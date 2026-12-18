@@ -1,0 +1,10 @@
+# Local secrets — never commit (compose reads the credentials from here)
+.env
+.env.*
+
+# Generated runtime config (mbsync.rc with per-host accounts, written by entrypoint.sh)
+config/
+
+# Local backups and desktop metadata
+*.bak-*
+.directory
